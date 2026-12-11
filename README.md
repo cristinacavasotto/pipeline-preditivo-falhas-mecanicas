@@ -15,19 +15,19 @@ Maria Cristina Cavasotto Botao
 - Treinar e ajustar os modelos KNN e Árvore de Decisão para evitar Overfitting.
 - Exportar o veredito e as métricas de acurácia para tomada de decisão.
 
-### Estrutura do Projeto
-
+## Estrutura do Projeto
+```text
 pipeline-preditivo-falhas-mecanicas/
-
 │
 ├── data/
 │   └── manutencao_preditiva.csv
 ├── README.md
 ├── requirements.txt
-└── projeto_ia_analise_preditiva.ipynb
+└── manutencao_preditiva.ipynb
+````
 
 ## Arquivos
-projeto_ia_analise_preditiva.ipynb
+manutencao_preditiva.ipynb
 
 Notebook principal responsável por executar todas as etapas do pipeline de Ciência de Dados:
 
@@ -79,7 +79,7 @@ Instale as dependências necessárias:
 
 bash
 pip install -r requirements.txt
-Execute o notebook projeto_ia_analise_preditiva.ipynb no Google Colab, Jupyter ou VS Code, rodando as células na ordem apresentada.
+Execute o notebook manutencao_preditiva.ipynb no Google Colab, Jupyter ou VS Code, rodando as células na ordem apresentada.
 
 ## Saída Esperada
 Ao final da execução, o modelo exibirá as métricas comparativas entre os dois algoritmos e o veredito final, semelhante a:
