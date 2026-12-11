@@ -18,6 +18,7 @@ Maria Cristina Cavasotto Botao
 ### Estrutura do Projeto
 
 pipeline-preditivo-falhas-mecanicas/
+
 │
 ├── data/
 │   └── manutencao_preditiva.csv
